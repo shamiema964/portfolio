@@ -7,7 +7,7 @@ const canHover=matchMedia("(hover:hover)").matches&&!matchMedia("(prefers-reduce
 const links=[["index.html","Home"],["about.html","About"],["projects.html","Projects"],["games.html","Games"],["services.html","Services"],["#mail","Contact"]];
 document.body.insertAdjacentHTML("afterbegin",'<div id="prog"></div><nav><a href="index.html" class="logo">Shamiema</a><ul>'+
   links.map(l=>'<li><a href="'+l[0]+'"'+(l[0]===page?' class="on"':'')+'>'+l[1]+'</a></li>').join("")+'</ul></nav>');
-document.body.insertAdjacentHTML("beforeend",'<footer><p class="find">Find me online: <a href="https://www.linkedin.com/in/shamiema-shahzad-34aa19311/" target="_blank" rel="noopener noreferrer">LinkedIn</a> &middot; <a href="https://www.etsy.com/shop/TheMimiMuse" target="_blank" rel="noopener noreferrer">Etsy shop</a> &middot; <a href="mailto:shamiemashahzad454@gmail.com">Email</a></p>&copy; Shamiema Shahzad &middot; Lahore, Pakistan</footer>');
+document.body.insertAdjacentHTML("beforeend",'<footer><p class="find">Find me online: <a href="https://www.linkedin.com/in/shamiema-shahzad-34aa19311/" target="_blank" rel="noopener noreferrer">LinkedIn</a> &middot; <a href="https://github.com/shamiema964" target="_blank" rel="noopener noreferrer">GitHub</a> &middot; <a href="https://www.etsy.com/shop/TheMimiMuse" target="_blank" rel="noopener noreferrer">Etsy shop</a> &middot; <a href="assets/files/Shamiema-Shahzad-CV.pdf" download>CV</a> &middot; <a href="mailto:shamiemashahzad454@gmail.com">Email</a></p>&copy; Shamiema Shahzad &middot; Lahore, Pakistan</footer>');
 addEventListener("scroll",()=>{const h=document.documentElement.scrollHeight-innerHeight;$("#prog").style.width=(h>0?scrollY/h*100:0)+"%"},{passive:true});
 
 /* envelope + vintage form (any page with #mail-slot) */
